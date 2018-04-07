@@ -1,3 +1,7 @@
+EM CONSTRUÇÃO
+***
+
+
 Como escrever código para este projeto
 ================
 
@@ -10,12 +14,14 @@ Como escrever código para este projeto
   - [define sentinelas](#define-sentinelas)
   - [define códigos erro](#define-código-erro)
 - [struct](#struct)
+  - [como declarar](#como-declarar)
+  - [funções da struct](#funções-da-struct)
 - [union](#union)
 - [enum](#enum)
 - [functions](#functions)
 - [Estruturas de decisão](#estruturas-decisão)
 - [Estruturas de repetição](#estruturas-repetição)
-- [Documentação](#Documentação)
+- [como documentar](#como-documentar)
 
 ## variáveis
 ### variáveis locais
@@ -107,6 +113,7 @@ int main(){
 
 ## struct
 ### Este software da uma atenção especial as `struct` devido a sua importância.
+### como declarar
 * Como declarar uma `struct`:
   * Nome com letras minúsculas;
   * Nome com sufixo `_s`;
@@ -128,6 +135,8 @@ struct endereco_s{
 } ;
 ```
 
+### funções da struct
+
 
 [&#8593; Índice](#Índice)
 
@@ -146,5 +155,5 @@ struct endereco_s{
 ## estruturas repetição
 [&#8593; Índice](#Índice)
 
-## Documentação
+## como documentar
 [&#8593; Índice](#Índice)
