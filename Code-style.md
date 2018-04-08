@@ -20,6 +20,8 @@ Como escrever código para este projeto
   - [Como declarar](#union)
   - [identificando tipo](#identificando-tipo)
 - [`enum`](#enum)
+  - [Como declarar](#como-declarar-3)
+  - [Nomes](#nomes)
 - [functions](#functions)
   - [Gets e Sets](#gets-e-sets)
   - [News e Dels](#news-e-dels)
