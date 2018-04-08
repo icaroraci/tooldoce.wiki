@@ -9,20 +9,33 @@ Como escrever código para este projeto
 - [variáveis](#variáveis)
   - [variáveis locais](#variáveis-locais)
   - [variáveis globais](#variáveis-globais)
-- [define](#define)
+- [`#define`](#define)
   - [Como declarar](#define)
   - [define sentinelas](#define-sentinelas)
   - [define códigos erro](#define-código-erro)
-- [struct](#struct)
-  - [como declarar](#como-declarar)
+- [`struct`](#struct)
+  - [como declarar](#como-declarar-1)
   - [funções da struct](#funções-da-struct)
-- [union](#union)
+- [`union`](#union)
+  - [Como declarar](#union)
   - [identificando tipo](#identificando-tipo)
-- [enum](#enum)
+- [`enum`](#enum)
 - [functions](#functions)
+  - [Gets e Sets](#gets-e-sets)
+  - [News e Dels](#news-e-dels)
 - [Estruturas de decisão](#estruturas-decisão)
+  - [`if`](#if)
+    - [`if-else`](#if-else)
+  - [`switch case`](#switch-case)
+  - [ternario `?`](#ternário)
+
 - [Estruturas de repetição](#estruturas-repetição)
+  - [for](#for)
+  - [while](#while)
+  - [do while](#do-while)
 - [como documentar](#como-documentar)
+
+***
 
 ## variáveis
 ### variáveis locais
@@ -69,7 +82,7 @@ int main(){
 
 [&#8593; Índice](#Índice)
 
-## define
+## `#define`
 ### Como declarar
 **`#define` é uma diretiva de pré-processador que gera uma constante**
 * Como declarar `#define`:
@@ -89,7 +102,7 @@ int main(){
 ```C
 #define PI 3.14
 ```
-### define código erro
+### `#define` código erro
 * Códigos de erro tem o prefixo `E_`:
 
 **Exemplo códigos de erro:**
@@ -101,7 +114,7 @@ int main(){
 #define E_CALLOC -103
 #define E_FREE -104
 ```
-### define sentinelas
+### `#define` sentinelas
 * Como declarar sentinelas no headers:
   * Nome em letras maiúsculas;
   * prefixo `INCLUIDO_` + NOME DO HEADER + sufixo `_H` .
@@ -114,7 +127,7 @@ int main(){
 
 [&#8593; Índice](#Índice)
 
-## struct
+## `struct`
 ### Este software da uma atenção especial as `struct` devido a sua importância.
 ### como declarar
 * Como declarar uma `struct`:
@@ -164,7 +177,7 @@ struct endereco{
 };
 ```
 
-### funções da struct
+### funções da `struct`
 * Funções são sempre `UpperCamelCase`;
 * Funções com o modificador de escopo`static` são prefixada com `_lowUpperCas`.
 
@@ -176,7 +189,7 @@ static void _delPais(Pais* t);
 
 [&#8593; Índice](#Índice)
 
-## union
+## `union`
 ### Como declarar
 * Como declarar um `union`:
   * Nome com letras minúsculas;
@@ -226,16 +239,28 @@ struct nota_s{
 ```
 [&#8593; Índice](#Índice)
 
-## enum
+## `enum`
 [&#8593; Índice](#Índice)
 
 ## functions
+### Gets e Sets
+### News e Dels
 [&#8593; Índice](#Índice)
 
 ## estruturas decisão
+
+### `if`
+### `if-else`
+### `switch case`
+### ternário `?`
 [&#8593; Índice](#Índice)
 
 ## estruturas repetição
+
+### `for`
+### `while`
+### `do while`
+
 [&#8593; Índice](#Índice)
 
 ## como documentar
