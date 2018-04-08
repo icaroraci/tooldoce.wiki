@@ -6,13 +6,13 @@ Como escrever código para este projeto
 ================
 
 ## Índice
-- [variáveis](#variáveis)
-  - [variáveis locais](#variáveis-locais)
-  - [variáveis globais](#variáveis-globais)
+- [Variáveis](#variáveis)
+  - [Variáveis locais](#variáveis-locais)
+  - [Variáveis globais](#variáveis-globais)
 - [`#define`](#define)
   - [Como declarar](#define)
-  - [define sentinelas](#define-sentinelas)
-  - [define códigos erro](#define-código-erro)
+  - [`#define` sentinelas](#define-sentinelas)
+  - [`#define` códigos erro](#define-código-erro)
 - [`struct`](#struct)
   - [como declarar](#como-declarar-1)
   - [funções da struct](#funções-da-struct)
@@ -22,16 +22,16 @@ Como escrever código para este projeto
 - [`enum`](#enum)
   - [Como declarar](#como-declarar-3)
   - [Nomes](#nomes)
-- [functions](#functions)
+- [Funções](#funções)
   - [Gets e Sets](#gets-e-sets)
   - [News e Dels](#news-e-dels)
-- [Estruturas de decisão](#estruturas-decisão)
+- [Estruturas de decisão](#estruturas-de-decisão)
   - [`if`](#if)
     - [`if-else`](#if-else)
   - [`switch case`](#switch-case)
-  - [ternario `?`](#ternário)
+  - [ternario `?`](#ternário-)
 
-- [Estruturas de repetição](#estruturas-repetição)
+- [Estruturas de repetição](#estruturas-de-repetição)
   - [for](#for)
   - [while](#while)
   - [do while](#do-while)
@@ -39,8 +39,8 @@ Como escrever código para este projeto
 
 ***
 
-## variáveis
-### variáveis locais
+## Variáveis
+### Variáveis locais
 * Como declarar variáveis:
   * Variáveis locais com nome em letras minúsculas;
   * Uma variável por linha;
@@ -57,7 +57,7 @@ int t;
 ```c
 int x, y;
 ```
-### variáveis globais
+### Variáveis globais
 * Como declarar variáveis globais:
   * Declare-a fora do escopo de qualquer função;
   * **Funções com variáveis locais com mesmo nome de variáveis globais, dará preferência a variáveis locais;**
@@ -131,7 +131,7 @@ int main(){
 
 ## `struct`
 ### Este software da uma atenção especial as `struct` devido a sua importância.
-### como declarar
+### Como declarar
 * Como declarar uma `struct`:
   * Nome com letras minúsculas;
     * Campos com nomes de `<tag>` devem ficar idênticos ao do Manual do Contribuinte (Quando aplicável);
@@ -179,7 +179,7 @@ struct endereco{
 };
 ```
 
-### funções da `struct`
+### Funções da `struct`
 * Funções são sempre `UpperCamelCase`;
 * Funções com o modificador de escopo`static` são prefixada com `_lowUpperCas`.
 
@@ -213,8 +213,8 @@ union NFref_u{
 	struct refECF_s refECF;
 };
 ```
-## identificando tipo
-### usamos [enum](#enum) para identificar os tipos
+## Identificando tipo
+### Usamos [enum](#enum) para identificar os tipos.
 
 **Exemplo**
 ```C
@@ -314,12 +314,12 @@ enum TIPO_OPERACAO_E {
 
 [&#8593; Índice](#Índice)
 
-## functions
+## Funções
 ### Gets e Sets
 ### News e Dels
 [&#8593; Índice](#Índice)
 
-## estruturas decisão
+## Estruturas de decisão
 
 ### `if`
 ### `if-else`
@@ -327,7 +327,7 @@ enum TIPO_OPERACAO_E {
 ### ternário `?`
 [&#8593; Índice](#Índice)
 
-## estruturas repetição
+## Estruturas de repetição
 
 ### `for`
 ### `while`
