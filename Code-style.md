@@ -17,6 +17,7 @@ Como escrever código para este projeto
   - [como declarar](#como-declarar)
   - [funções da struct](#funções-da-struct)
 - [union](#union)
+  - [identificando tipo](#identificando-tipo)
 - [enum](#enum)
 - [functions](#functions)
 - [Estruturas de decisão](#estruturas-decisão)
@@ -28,6 +29,7 @@ Como escrever código para este projeto
 * Como declarar variáveis:
   * Variáveis locais com nome em letras minúsculas;
   * Uma variável por linha;
+    * Isso também se aplica para campos de `struct` e `enum`
   * Declarar a variável o mais próximo possível do seu uso.
 * Cada declaração deve ter apenas uma variável declarada nela.
 
@@ -75,6 +77,7 @@ int main(){
   * Sua sintaxe é: `#define <CONSTANTE_NOME> <valor>`;
   * A declaração deve ser feita no início do programa;
   * `#define` não precisa de ponto e vírgula.
+* `#define` para funções `inline` são bem vindas.
 
 **Indesejado:**
 ```c
@@ -116,10 +119,12 @@ int main(){
 ### como declarar
 * Como declarar uma `struct`:
   * Nome com letras minúsculas;
+    * Campos com nomes de `<tag>` devem ficar idênticos ao do Manual do Contribuinte (Quando aplicável);
   * Nome com sufixo `_s`;
   * Declaração sem `typedef`;
   * Campos com nomes idênticos ao do Manual do Contribuinte (Quando aplicável);
   * A grande maioria são do `tipo opaco`;
+  * Um campo para cada linha;
   * Quando se faz necessário o uso do `typedef`, perdesse o sufixo `_s` e a primeira letra do nome é maiúscula.
 
 **Desejado:**
@@ -132,15 +137,93 @@ struct endereco_s{
 	uint32_t CEP;
 	uint64_t fone;
 	Municipio *municipio;
-} ;
+};
+```
+
+**Indesejado:**
+```C
+struct Endereco_s{
+	const char *xLgr;
+	const char* nro;
+	const char *Cpl;
+	const char *xBairro;
+	uint32_t CEP;
+	uint64_t fone;
+	Municipio *municipio;
+};
+```
+```C
+struct endereco{
+	const char *xLgr;
+	const char* nro;
+	const char *Cpl;
+	const char *xBairro;
+	uint32_t CEP;
+	uint64_t fone;
+	Municipio *municipio;
+};
 ```
 
 ### funções da struct
+* Funções são sempre `UpperCamelCase`;
+* Funções com o modificador de escopo`static` são prefixada com `_lowUpperCas`.
 
+**Desejado:**
+```c
+Endereco * NewEndereco();
+static void _delPais(Pais* t);
+```
 
 [&#8593; Índice](#Índice)
 
 ## union
+### Como declarar
+* Como declarar um `union`:
+  * Nome com letras minúsculas;
+    * Campos com nomes de `<tag>` devem ficar idênticos ao do Manual do Contribuinte (Quando aplicável);
+  * Nome com sufixo `_u`;
+  * Declaração sem `typedef`;
+  * A grande maioria são do `tipo opaco`;
+  * Um campo para cada linha;
+  * Quando se faz necessário o uso do `typedef`, perdesse o sufixo `_u` e a primeira letra do nome é maiúscula.
+* Campos com nomes de <tag> idênticos ao do Manual do Contribuinte (Quando aplicável);
+
+**Desejado:**
+```C
+union NFref_u{
+	struct refNFe_s refNFe;
+	struct refNF_s refNF;
+	struct refNFP_s refNFP;
+	struct refCTe_s refCTe;
+	struct refECF_s refECF;
+};
+```
+## identificando tipo
+### usamos [enum](#enum) para identificar os tipos
+
+**Exemplo**
+```C
+union NFref_u{
+	struct refNFe_s refNFe;
+	struct refNF_s refNF;
+	struct refNFP_s refNFP;
+	struct refCTe_s refCTe;
+	struct refECF_s refECF;
+};
+
+enum TIPO_NOTA_E {
+    NOTA_NFE = 0,
+    NOTA_NF  = 2,
+    NOTA_NFP = 3,
+    NOTA_CTE = 4,
+    NOTA_ECF = 9
+};
+struct nota_s{
+    union NFref_u nota;
+    enum TIPO_NOTA_E tipo;
+};    
+
+```
 [&#8593; Índice](#Índice)
 
 ## enum
