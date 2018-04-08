@@ -240,6 +240,76 @@ struct nota_s{
 [&#8593; Índice](#Índice)
 
 ## `enum`
+### Como declarar:
+* Use letras maiúsculas;
+* Use o sufixo `_E`;
+* Não use `typedef` salva rara exceções;
+* Declare somente um valor por linha;
+* É permitido comentários `/*comentário*/` entre os campos;
+* Declare-os preferencialmente nos headers;
+* Atribua valor sempre que possível.
+
+**EXEMPLO:**
+
+```C
+enum COD_UF_E {
+	/* Regiao Norte*/
+	UF_RONDONIA = 11,
+	UF_ACRE = 12,
+	UF_AMAZONAS = 13,
+	UF_RORAIMA = 14,
+	UF_PARA = 15,
+	UF_AMAPA = 16,
+	UF_TOCANTIS = 17,
+	/*Regiao Nordeste*/
+	UF_MARANHAO = 21,
+	UF_PIAUI = 22,
+	UF_CEARA = 23,
+	UF_RIO_GRANDE_N = 24,
+	UF_PARAIBA = 25,
+	UF_PERNAMBUCO = 26,
+	UF_ALAGOAS = 27,
+	UF_SERGIPE = 28,
+	UF_BAHIA = 29,
+	/*Regiao Sudeste*/
+	UF_MINAS_GERAIS = 31,
+	UF_ESPIRITO_SANTO = 32,
+	UF_RIO_JANEIRO = 33,
+	UF_SAO_PAULO = 35,
+	/*Regiao Sul*/
+	UF_PARANA = 41,
+	UF_SANTA_CATARINA = 42,
+	UF_RIO_GRANDE_S = 43,
+	/*Regiao Centro Oeste*/
+	UF_MATO_GROSSO_S = 50,
+	UF_MATO_GROSSO = 51,
+	UF_GOIAS = 52,
+	UF_DISTRITO_FEDERAL = 53
+};
+
+enum FORMA_PAGAMENTO_E {
+	PAGAMENTO_AVISTA = 0,
+	PAGAMENTO_PRAZO = 1,
+	PAGAMENTO_OUTROS = 2
+};
+
+enum DOCUMENTO_MODELO_E {
+	MODELO_NFE = 55,
+	MODELO_NFCE = 65
+};
+```
+### Nomes
+* Use preferencialmente nomes compostos;
+* Deem nomes que fazem sentido.
+
+**EXEMPLO:**
+```C
+enum TIPO_OPERACAO_E {
+	OPERACAO_ENTRADA = 0,
+	OPERACAO_SAIDA = 1
+};
+```
+
 [&#8593; Índice](#Índice)
 
 ## functions
