@@ -315,8 +315,33 @@ enum TIPO_OPERACAO_E {
 [&#8593; Índice](#Índice)
 
 ## Funções
+* As funções que alocam e desalocam memória, precisa tratar desses ponteiros para evitar erros.
 ### Gets e Sets
+* Funções `UpperCamelCase`;
+* Funções com o prefixos `Get`  ou `Set` seguido do nome do campo;
+* Em sua maioria essas funções tem visibilidade para todo o projeto.
+
+**EXEMPLO:**
+
+```C
+unsigned int SetCEP(Endereco * end, unsigned int c);
+unsigned int GetCEP(Endereco * end);
+```
+
 ### News e Dels
+* Funções `UpperCamelCase`;
+* Funções com o prefixos New  ou `Del` seguido do nome do Objeto;
+  * Prefixo `_del` ou `_new` somado ao nome do objeto para funções com `static`;
+* Visibilidade dessas funções nem sempre disponível para todo o usuário.
+
+**EXEMPLO:**
+```C
+Endereco *  NewEndereco(void);
+void DelEndereco(Endereco* t);
+unsigned int SetCEP(Endereco * end, unsigned int c);
+unsigned int GetCEP(Endereco * end);
+```
+
 [&#8593; Índice](#Índice)
 
 ## Estruturas de decisão
