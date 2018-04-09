@@ -6,6 +6,7 @@ Como escrever código para este projeto
 ================
 
 ## Índice
+- [Geral](#geral)
 - [Variáveis](#variáveis)
   - [Variáveis locais](#variáveis-locais)
   - [Variáveis globais](#variáveis-globais)
@@ -39,6 +40,10 @@ Como escrever código para este projeto
 
 ***
 
+##Geral
+* Palavras reservadas (`if` `int` `while` `const` `typedef`) são sempre seguidas de em espaço em branco;
+  * Exeto para 'return' quando a função é do tipo 'void'.
+ 
 ## Variáveis
 ### Variáveis locais
 * Como declarar variáveis:
@@ -179,9 +184,8 @@ struct endereco{
 };
 ```
 
-### Funções da `struct`
-* Funções são sempre `UpperCamelCase`;
-* Funções com o modificador de escopo`static` são prefixada com `_lowUpperCas`.
+
+
 
 **Desejado:**
 ```c
@@ -316,14 +320,22 @@ enum TIPO_OPERACAO_E {
 
 ## Funções
 * As funções que alocam e desalocam memória, precisa tratar desses ponteiros para evitar erros.
+  * Verifique se `malloc()` retornou `NULL`;
+  * Verifique se o ponteiro é `NULL` antes de chamar `free()`;
+  * `strdup()` pode falhar ao tentar alocar memória;
+  * `mencpy()`  falha se passado um ponteiro nulo; 
+* Funções devem ter seu tipo e modificadores declarados na mesma linha que seu nome;
+* Funções são sempre `UpperCamelCase`;
+* Funções com o modificador de escopo`static` são prefixada com `_lowCamelCase`.
 ### Gets e Sets
 * Funções `UpperCamelCase`;
 * Funções com o prefixos `Get`  ou `Set` seguido do nome do campo;
-* Em sua maioria essas funções tem visibilidade para todo o projeto.
+* Em sua maioria, funções `Gets` e `Sets` tem visibilidade para todo o projeto.
 
 **EXEMPLO:**
 
 ```C
+static void _delYoda();
 unsigned int SetCEP(Endereco * end, unsigned int c);
 unsigned int GetCEP(Endereco * end);
 ```
@@ -347,6 +359,14 @@ unsigned int GetCEP(Endereco * end);
 ## Estruturas de decisão
 
 ### `if`
+
+```C
+	if (){
+		/*Código aqui*/
+	}else {
+		/*Mais código aqui*/
+	}
+```
 ### `if-else`
 ### `switch case`
 ### ternário `?`
