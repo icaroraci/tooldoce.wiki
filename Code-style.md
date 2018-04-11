@@ -145,7 +145,7 @@ int main(){
   * Campos com nomes idênticos ao do Manual do Contribuinte (Quando aplicável);
   * A grande maioria são do `tipo opaco`;
   * Um campo para cada linha;
-  * Quando se faz necessário o uso do `typedef`, perdesse o sufixo `_s` e a primeira letra do nome é maiúscula.
+  * Quando se faz necessário o uso do `typedef`, perde-se o sufixo `_s` e a primeira letra do nome é maiúscula.
 
 **Desejado:**
 ```C
