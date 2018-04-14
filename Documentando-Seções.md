@@ -7,13 +7,13 @@
 <div class="block block-first title title-formal"><span class="title"><span class="label"><span style="font-style: italic; ">Example 3-4</span> </span>Bloco de comentário de sessão</span></div>
 <div class="example-inner">
           <div dir="ltr" class=" block programlisting block-indent block-first"><pre class="programlisting">/**
- * SECTION:meepapp
- * @short_description: A classe do aplicativo
- * @title: Aplicativo Meep
+ * SECTION:xml
+ * @short_description: Módulo para gerar xml.
+ * @title: XML writer
  * @section_id:
  * @see_also: #MeepSettings
  * @stability: Estável
- * @include: meep/app.h
+ * @include: include/xml.h
  * @image: aplicativo.png
  *
  * A classe do aplicativo cuida de ...
