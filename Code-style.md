@@ -397,7 +397,7 @@ rc = foo();
 ### `switch case`
 * Sempre que possível, colocar `default`;
 * Não se esqueça de `break`;
-* A instrução switch deve ser escrita como no exemplo:
+* A instrução `switch` deve ser escrita como no exemplo:
 
 **DESEJADO:**
 ```C
@@ -440,8 +440,20 @@ for (i=0; i<10; i++){
 ```
 
 ### `while`
-### `do while`
+* A instrução `while` deve ser escrita como no exemplo:
 
+**DESEJADO:**
+```c
+  while ( x < 10 ) { 
+      printf( "%d\n", x );
+      x++;             
+  }
+```
+### `do while`
+```c
+do {
+} while ( condição );
+```
 [&#8593; Índice](#Índice)
 
 ## como documentar
