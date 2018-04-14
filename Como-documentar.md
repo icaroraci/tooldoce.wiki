@@ -22,19 +22,23 @@ O “identificador” é uma linha com o nome do item ao qual o comentário est�
 
 O bloco “documentação” também é diferente para cada tipo de símbolo. Tipos de símbolos que levam parâmetros, como funções e macros, têm a descrição de parâmetro começando com uma linha vazia (apenas com um “*”). Posteriormente, segue com a descrição detalhada. Todas as linhas (fora das listagens do programa e seções CDATA) contendo apenas um “ *” (espaço em branco e asterisco) são convertidas para quebras de parágrafos. Se você não quiser uma quebra de parágrafo, altere isso para “ * “ (espaço, asterisco, espaço e espaço). Isso é útil em textos pré-formatados (listagens de código).
 
-<div class="admonition block tip block-indent"><div class="tip-inner">
-        <p class="para block block-first">Ao documentar um código, descreva dois aspectos: </p><div class="block list itemizedlist"><ul class="itemizedlist">
-<li class="li-first">
-               <span class="para">O que é: O nome de uma classe ou função pode, em alguns casos, levar a um entendimento equivocado pessoas com experiências diferentes.</span>
-             </li>
-<li>
-               <span class="para">O que isso faz: Fale sobre usos comuns. Coloque em relação com a outra API.</span>
-             </li>
-</ul></div><p></p>
-      </div></div>
-        
+
+### Ao documentar um código, descreva dois aspectos: 
+* O que é: 
+  * O nome de uma classe ou função pode, em alguns casos, levar a um entendimento equivocado pessoas com experiências diferentes.
+* O que isso faz: 
+  * Fale sobre usos comuns. Coloque em relação com a outra API.
 
 
-[struct](#struct)
+<div class="example-inner">
+          <div dir="ltr" class=" block programlisting block-indent block-first"><pre class="programlisting">
+* Use function() para referir às funções ou macros que levam argumentos.
+* Use @param para se referir a parâmetros. Também, use isso ao se referir a parâmetros de outras funções,relacionadas àquele sendo descrito.
+* Use %constant para se referir a uma constante, ex.: %G_TRAVERSE_LEAFS.
+* Use #symbol para se referir a outros tipos de símbolos, ex.: structs, enums e macros que não levam argumentos.
+* Use #Struct.field para se referir a um campo dentro de uma estrutura.
+</pre></div>
+        </div>        
 
-[funções](#funções)
+
+
