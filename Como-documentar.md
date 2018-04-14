@@ -41,4 +41,44 @@ O bloco “documentação” também é diferente para cada tipo de símbolo. Ti
         </div>        
 
 
+## Estilo MarkDown:
+<div class="example-inner">
+          <div dir="ltr" class=" block programlisting block-indent block-first"><pre class="programlisting">/**
+ * identificador:
+ *
+ * parágrafo de documentação ...
+ *
+ * # Subtítulo #
+ *
+ * ## Segundo subtítulo
+ *
+ * # Subtítulo com um link âncora # {#titulo-dois}
+ *
+ * mais documentação:
+ *
+ * - item 1 da lista
+ *
+ *   Parágrafo dentro de um item de lista.
+ *
+ * - item 2 da lista
+ *
+ * 1. item numerado da lista
+ *
+ * 2. outro item numerado da lista
+ *
+ * Outro parágrafo. [Um link para o site do GNOME](http://www.gnome.org/)
+ *
+ * ![uma imagem embutida](plot-result.png)
+ *
+ * [Um link para um título acima][titulo-dois]
+ *
+ * Um exemplo em linguagem C:
+ * |[&lt;!-- language="C" --&gt;
+ * GtkWidget *label = gtk_label_new ("Esplêndido!");
+ * ]|
+ */
+</pre></div>
+        </div>
+
+
 
