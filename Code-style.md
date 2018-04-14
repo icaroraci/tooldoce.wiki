@@ -54,12 +54,12 @@ Como escrever código para este projeto
   * Declarar a variável o mais próximo possível do seu uso.
 * Cada declaração deve ter apenas uma variável declarada nela.
 
-**Desejado:**
+**DESEJADO:**
 ```c
 int x;
 int t;
 ```
-**Indesejado:**
+**INDESEJADO:**
 ```c
 int x, y;
 ```
@@ -71,7 +71,7 @@ int x, y;
   * Use o sufixo _g.
 * Evite ao máximo adicionar variáveis globais ao projeto.
 
-**Desejado:**
+**DESEJADO:**
 ```c
 int global_g;
 int main(){
@@ -79,7 +79,7 @@ int main(){
 }
 ```
 
-**Indesejado:**
+**INDESEJADO:**
 
 ```c
 int global;
@@ -100,13 +100,13 @@ int main(){
   * `#define` não precisa de ponto e vírgula.
 * `#define` para funções `inline` são bem vindas.
 
-**Indesejado:**
+**INDESEJADO:**
 ```c
 #define pi 3.14
 #define PI 3.14;
 ```
 
-**Desejado:**
+**DESEJADO:**
 ```C
 #define PI 3.14
 ```
@@ -148,7 +148,7 @@ int main(){
   * Um campo para cada linha;
   * Quando se faz necessário o uso do `typedef`, perde-se o sufixo `_s` e a primeira letra do nome é maiúscula.
 
-**Desejado:**
+**DESEJADO:**
 ```C
 struct endereco_s{
 	const char *xLgr;
@@ -161,7 +161,7 @@ struct endereco_s{
 };
 ```
 
-**Indesejado:**
+**INDESEJADO:**
 ```C
 struct Endereco_s{
 	const char *xLgr;
@@ -188,7 +188,7 @@ struct endereco{
 
 
 
-**Desejado:**
+**DESEJADO:**
 ```c
 Endereco* NewEndereco();
 static void _delPais(Pais *t);
@@ -208,7 +208,7 @@ static void _delPais(Pais *t);
   * Quando se faz necessário o uso do `typedef`, perdesse o sufixo `_u` e a primeira letra do nome é maiúscula.
 * Campos com nomes de <tag> idênticos ao do Manual do Contribuinte (Quando aplicável);
 
-**Desejado:**
+**DESEJADO:**
 ```C
 union NFref_u{
 	struct refNFe_s refNFe;
@@ -361,9 +361,10 @@ unsigned int GetCEP(Endereco *end);
 
 ### `if`
 * Não chame funções dentro de `if`;
+* Condições de [Yoda](https://en.wikipedia.org/wiki/Yoda_conditions) não devem ser usadas:
 * Sempre usar `{ }` mesmo para uma só instrução.
 
-**Desejado**
+**DESEJADO:**
 
 ```C
 int rc;
@@ -373,7 +374,7 @@ rc = foo();
 	}
 ```
 
-**Desejado**
+**DESEJADO:**
 
 ```C
 	if (foo()){
@@ -394,6 +395,25 @@ rc = foo();
 	}
 ```
 ### `switch case`
+* Sempre que possível, colocar `default`;
+* Não se esqueça de `break`;
+* A instrução switch deve ser escrita como no exemplo:
+
+**DESEJADO:**
+```C
+ switch (var){
+	case 1:
+		foo();
+		i++;
+		break;
+	case 2:
+		bar();
+		--i;
+		break;
+	default:
+		x++;
+};
+```
 ### ternário `?`
 [&#8593; Índice](#Índice)
 
