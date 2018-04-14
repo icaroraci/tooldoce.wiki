@@ -29,6 +29,6 @@ struct endereco_s{
         </div>
 </div>
 <p class="para block">Use <span class="code" dir="ltr">/*&lt; private &gt;*/</span> antes dos campos da struct privada que você deseja esconder. Use <span class="code" dir="ltr">/*&lt; public &gt;*/</span> para o comportamento inverso.</p>
-<p class="para block">Se o primeiro campo for “g_iface”, “parent_instance” ou “parent_class”, ele será automaticamente considerado como privado e não precisará ser mencionado no bloco de comentário.</p>
+
 <p class="para block">Blocos de comentário de struct também podem ser usados para GObjects e GObjectClasses. É normalmente uma boa ideia adicionar um bloco de comentário para uma classe, se ela possui vmethods (pois assim é como elas podem ser documentadas). Para o próprio GOBject pode-se usar os documentos de seção relacionados, tendo um bloco separado para a instância do struct seria útil se a instância possui campos públicos. Uma desvantagem aqui é que isso cria duas entradas no índice do mesmo nome (a estrutura e a seção).</p>
 </div>
