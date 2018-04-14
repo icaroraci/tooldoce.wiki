@@ -415,11 +415,30 @@ rc = foo();
 };
 ```
 ### ternário `?`
+* Use com parcimônia;
+* Sempre em uma única linha.
+
+
+**DESEJADO:**
+```c
+#define free_memory(p) (p == NULL ? p : free(p))
+```
 [&#8593; Índice](#Índice)
 
 ## Estruturas de repetição
 
 ### `for`
+* Expressões, entre parênteses, devem ser separadas por espaço após o ponto-e-vírgula;
+* Para compatibilidade e portabilidade declare o contador fora da instrução;
+* Sempre usar `{ }` mesmo para uma só instrução.
+
+**DESEJADO:**
+```c
+for (i=0; i<10; i++){
+	foo();
+}
+```
+
 ### `while`
 ### `do while`
 
