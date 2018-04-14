@@ -4,18 +4,16 @@
 <div class="block block-first title title-formal"><span class="title"><span class="label"><span style="font-style: italic; ">Example 3-11</span> </span>Bloco de comentário de enum</span></div>
 <div class="example-inner">
           <div dir="ltr" class=" block programlisting block-indent block-first"><pre class="programlisting">/**
- * Alguma coisa:
- * @ALGUMACOISA_FOO: alguma coisa foo
- * @ALGUMCAOISA_BAR: alguma coisa bar
+ * DOCUMENTO_MODELO_E:
+ * @MODELO_NFE: NF-e emitida em substituição ao modelo 1 ou 1A;
+ * @MODELO_NFCE: NFC-e, utilizada nas operações de venda no varejo
  *
- * Valores de enum usados para a coisa, para especificar a coisa.
+ * Código do Modelo do Documento Fiscal.
  */
-typedef enum {
-  ALGUMACOISA_FOO,
-  ALGUMACOISA_BAR,
-  /*&lt; private &gt;*/
-  ALGUMACOISA_CONTAGEM
-} Alguma coisa;
+enum DOCUMENTO_MODELO_E {
+	MODELO_NFE = 55,
+	MODELO_NFCE = 65
+};
 </pre></div>
         </div>
 </div>
