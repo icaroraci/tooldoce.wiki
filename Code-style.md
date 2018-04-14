@@ -98,11 +98,12 @@ int global;
   * `#define` não precisa de ponto e vírgula.
 * `#define` para funções `inline` são bem vindas.
 
-**INDESEJADO:**
+
 **DESEJADO:**
 ```C
 #define PI 3.14
 ```
+**INDESEJADO:**
 ```c
 #define pi 3.14
 #define PI 3.14;
