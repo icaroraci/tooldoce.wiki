@@ -78,18 +78,12 @@ int x, y;
 **DESEJADO:**
 ```c
 int global_g;
-int main(){
-...
-}
 ```
 
 **INDESEJADO:**
 
 ```c
 int global;
-int main(){
-...
-}
 ```
 
 [&#8593; Índice](#Índice)
@@ -105,14 +99,13 @@ int main(){
 * `#define` para funções `inline` são bem vindas.
 
 **INDESEJADO:**
-```c
-#define pi 3.14
-#define PI 3.14;
-```
-
 **DESEJADO:**
 ```C
 #define PI 3.14
+```
+```c
+#define pi 3.14
+#define PI 3.14;
 ```
 ### `#define` código erro
 * Códigos de erro tem o prefixo `E_`:
