@@ -16,10 +16,9 @@
 <div class="block block-first title title-formal"><span class="title"><span class="label"><span style="font-style: italic; "></span> </span>Bloco de comentário de função</span></div>
 <div class="example-inner">
           <div dir="ltr" class=" block programlisting block-indent block-first"><pre class="programlisting">/**
- * nome_da_função:
- * @par1:  descrição do parâmetro 1. Esta pode se estender por mais de
- * uma linha.
- * @par2:  descrição do parâmetro 2
+ * nome_da_função: SetLgr();
+ * @end*:  Ponteiro para o Endereco que contem os dados
+ * @xlgr:  Ponteiro de string do logradouro
  * @...: uma lista de bars terminada em %NULL
  *
  * A descrição da função vai aqui. Você pode usar @par1 para se referir a parâmetros
@@ -27,7 +26,7 @@
  * para constantes, nome_da_função2() para funções e #GtkWidget para links para
  * outras declarações (que pode ser documentada em outro lugar).
  *
- * Returns: um inteiro.
+ * Returns: Retorna 0 se tudo certo, do contrário retorna numero do erro (negativo).
  *
  * Since: 2.2
  * Deprecated: 2.18: Use outra_função() em seu lugar.
