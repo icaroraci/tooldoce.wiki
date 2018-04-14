@@ -40,7 +40,7 @@ Como escrever código para este projeto
 
 ***
 
-##Geral
+## Geral
 * Palavras reservadas (`if` `int` `while` `const` `typedef`) são sempre seguidas de em espaço em branco;
   * Exeto para 'return' quando a função é do tipo 'void'.
  
@@ -164,7 +164,7 @@ struct endereco_s{
 ```C
 struct Endereco_s{
 	const char *xLgr;
-	const char* nro;
+	const char *nro;
 	const char *Cpl;
 	const char *xBairro;
 	uint32_t CEP;
@@ -175,7 +175,7 @@ struct Endereco_s{
 ```C
 struct endereco{
 	const char *xLgr;
-	const char* nro;
+	const char *nro;
 	const char *Cpl;
 	const char *xBairro;
 	uint32_t CEP;
@@ -189,7 +189,7 @@ struct endereco{
 
 **Desejado:**
 ```c
-Endereco * NewEndereco();
+Endereco* NewEndereco();
 static void _delPais(Pais* t);
 ```
 
