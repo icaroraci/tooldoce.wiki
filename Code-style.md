@@ -150,13 +150,13 @@ int main(){
 **Desejado:**
 ```C
 struct endereco_s{
-	const char *xLgr;
+	const char* xLgr;
 	const char* nro;
-	const char *Cpl;
-	const char *xBairro;
+	const char* Cpl;
+	const char* xBairro;
 	uint32_t CEP;
 	uint64_t fone;
-	Municipio *municipio;
+	Municipio* municipio;
 };
 ```
 
