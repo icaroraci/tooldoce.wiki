@@ -1,7 +1,3 @@
-EM CONSTRUÇÃO
-***
-
-
 Como escrever código para este projeto
 ================
 
