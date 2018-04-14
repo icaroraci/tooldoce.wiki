@@ -41,10 +41,18 @@ Como escrever código para este projeto
 ***
 
 ## Geral
-* Palavras reservadas (`if` `int` `while` `const` `typedef`) são sempre seguidas de em espaço em branco;
-  * Exeto para 'return' quando a função é do tipo 'void'.
+* Palavras reservadas (`if` `int` `while` `const` `typedef`) são sempre seguidas de um espaço em branco;
+  * Exeto para `return` quando a função é do tipo `void`.
+* Tipos de dados inteiros devem ser declarados no padrão do header `stdint.h`:
+
+| unsigned | min - max                | signed  | min - max                                  |
+|----------|--------------------------|---------|--------------------------------------------|
+| uint8_t  | 0 a 255                  | int8_t  |  -128 a 127                                |
+| uint16_t | 0 a 65535                | int16_t | -32768 a 32767                             |
+| uint32_t | 0 a 4294967295U          | int32_t | -2147483648 a 2147483647                   |
+| uint64_t | 0 a 18446744073709551615 | int64_t | -9223372036854775808 a 9223372036854775807 |
+
 * Use ```char *var``` ao invés de ```char* var```;
- 
 ## Variáveis
 ### Variáveis locais
 * Como declarar variáveis:
