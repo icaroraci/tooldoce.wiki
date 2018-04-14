@@ -43,6 +43,7 @@ Como escrever código para este projeto
 ## Geral
 * Palavras reservadas (`if` `int` `while` `const` `typedef`) são sempre seguidas de em espaço em branco;
   * Exeto para 'return' quando a função é do tipo 'void'.
+* Use ```char *var``` ao invés de ```char* var```;
  
 ## Variáveis
 ### Variáveis locais
@@ -150,13 +151,13 @@ int main(){
 **Desejado:**
 ```C
 struct endereco_s{
-	const char* xLgr;
-	const char* nro;
-	const char* Cpl;
-	const char* xBairro;
+	const char *xLgr;
+	const char *nro;
+	const char *Cpl;
+	const char *xBairro;
 	uint32_t CEP;
 	uint64_t fone;
-	Municipio* municipio;
+	Municipio *municipio;
 };
 ```
 
@@ -190,7 +191,7 @@ struct endereco{
 **Desejado:**
 ```c
 Endereco* NewEndereco();
-static void _delPais(Pais* t);
+static void _delPais(Pais *t);
 ```
 
 [&#8593; Índice](#Índice)
@@ -336,8 +337,8 @@ enum TIPO_OPERACAO_E {
 
 ```C
 static void _delYoda();
-unsigned int SetCEP(Endereco * end, unsigned int c);
-unsigned int GetCEP(Endereco * end);
+unsigned int SetCEP(Endereco *end, unsigned int c);
+unsigned int GetCEP(Endereco *end);
 ```
 
 ### News e Dels
@@ -349,9 +350,9 @@ unsigned int GetCEP(Endereco * end);
 **EXEMPLO:**
 ```C
 Endereco *  NewEndereco(void);
-void DelEndereco(Endereco* t);
-unsigned int SetCEP(Endereco * end, unsigned int c);
-unsigned int GetCEP(Endereco * end);
+void DelEndereco(Endereco *t);
+unsigned int SetCEP(Endereco *end, unsigned int c);
+unsigned int GetCEP(Endereco *end);
 ```
 
 [&#8593; Índice](#Índice)
@@ -359,15 +360,39 @@ unsigned int GetCEP(Endereco * end);
 ## Estruturas de decisão
 
 ### `if`
+* Não chame funções dentro de `if`;
+* Sempre usar `{ }` mesmo para uma só instrução.
+
+**Desejado**
 
 ```C
-	if (){
+int rc;
+rc = foo();
+	if (rc){
+		/*Código aqui*/
+	}
+```
+
+**Desejado**
+
+```C
+	if (foo()){
+		/*Código aqui*/
+	}
+```
+### `if-else`
+
+* Indentar `else` alinhado com `if`;
+* Sempre usar `{ }` no `else`mesmo para uma só instrução.
+
+**DESEJADO:**
+```C
+	if (foo()){
 		/*Código aqui*/
 	}else {
 		/*Mais código aqui*/
 	}
 ```
-### `if-else`
 ### `switch case`
 ### ternário `?`
 [&#8593; Índice](#Índice)
