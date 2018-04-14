@@ -1,1 +1,0 @@
-### [Documentação oficial GTK-Doc](https://developer.gnome.org/gtk-doc-manual/stable/index.html.pt_BR)
