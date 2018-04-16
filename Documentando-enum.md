@@ -1,7 +1,7 @@
 <div class="division sect2">
 <div class="header"><h2 class="sect2 title"><span class="title"><span class="label"></span>Bloco de comentário de enum</span></h2></div>
 <div class=" block example block-first block-indent">
-<div class="block block-first title title-formal"><span class="title"><span class="label"><span style="font-style: italic; ">Example 3-11</span> </span>Bloco de comentário de enum</span></div>
+<div class="block block-first title title-formal"><span class="title"><span class="label"> </span>Bloco de comentário de enum</span></div>
 <div class="example-inner">
           <div dir="ltr" class=" block programlisting block-indent block-first"><pre class="programlisting">/**
  * DOCUMENTO_MODELO_E:
